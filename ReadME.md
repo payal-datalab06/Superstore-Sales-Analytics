@@ -1,4 +1,4 @@
-## 📊 Superstore Sales Analytics Dashboard | Power BI
+# 📊 Superstore Sales Analytics Dashboard | Power BI
 
 An interactive business intelligence project developed using Microsoft Power BI to analyze sales performance, product trends, customer behavior, profitability, and regional performance.
 
@@ -6,13 +6,13 @@ The dashboard transforms Superstore sales data into meaningful business insights
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview
 
 The Superstore Sales Analytics Dashboard provides a comprehensive overview of business performance.
 
 The main objective of this project is to identify sales trends, understand customer purchasing behavior, evaluate product performance, and analyze regional profitability to support data-driven business decisions.
 
-# 🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Analyze overall sales and profitability.
 - Identify top-performing products and categories.
@@ -21,14 +21,14 @@ The main objective of this project is to identify sales trends, understand custo
 - Track monthly sales trends.
 - Identify business opportunities through data visualization.
 
-# 🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - Microsoft Power BI – Dashboard development and visualization.
 - Microsoft Excel / CSV – Data source and data preparation.
 - Power Query – Data transformation and cleaning.
 - DAX – Measures and KPI calculations.
 
-# 📈 Dashboard Highlights
+## 📈 Dashboard Highlights
 
 The project consists of five interactive report pages.
 
@@ -65,7 +65,7 @@ The project consists of five interactive report pages.
 - Monthly sales trends by region.
 - Regional sales performance comparison.
 
-# 📊 Key Performance Indicators (KPIs)
+## 📊 Key Performance Indicators (KPIs)
 
 The dashboard highlights the following business metrics:
 
@@ -77,7 +77,7 @@ Total Profit| $251.94K
 
 Note: KPI values represent the current dashboard overview and may change when filters are applied.
 
-# ⚙️ Interactive Features
+## ⚙️ Interactive Features
 
 - Date range filtering.
 - Segment-based filtering.
@@ -87,7 +87,7 @@ Note: KPI values represent the current dashboard overview and may change when fi
 - Cross-filtering between visuals.
 - Interactive navigation between report pages.
 
-# 💡 Business Insights
+## 💡 Business Insights
 
 The dashboard helps explore important business questions:
 
@@ -98,7 +98,7 @@ The dashboard helps explore important business questions:
 - How does customer purchasing behavior affect business performance?
 - Which regions demonstrate stronger profitability?
 
-# 🚀 How to Explore the Project
+## 🚀 How to Explore the Project
 
 1. Clone or download this repository.
 2. Download and install Microsoft Power BI Desktop.
@@ -106,7 +106,7 @@ The dashboard helps explore important business questions:
 4. If prompted, update the dataset source path.
 5. Explore the dashboard using interactive filters and navigation buttons.
 
-# 📚 What I Learned
+## 📚 What I Learned
 
 Through this project, I gained practical experience in:
 
@@ -117,7 +117,7 @@ Through this project, I gained practical experience in:
 - Designing multi-page analytical reports.
 - Converting raw business data into meaningful insights.
 
-# 👩‍💻 About the Creator
+## 👩‍💻 About the Creator
 
 Payal Patil
 
