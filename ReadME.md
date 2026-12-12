@@ -102,16 +102,14 @@ The dashboard helps explore important business questions:
 
 Superstore-Sales-Analytics/
 │
-├── Superstore_Sales_Dashboard.pbix
-│
-├── Project_Documentation.pdf
-│
 ├── Screenshots/
-│   ├── Home_Page.png
+│   ├── Home.png
 │   ├── Sales_Overview.png
 │   ├── Product_Analysis.png
 │   ├── Customer_Analysis.png
 │   └── Regional_Analysis.png
+│
+├── Superstore_Sales_Dashboard.pbix
 │
 └── README.md
 
